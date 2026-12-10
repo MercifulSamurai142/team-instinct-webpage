@@ -66,16 +66,17 @@ export const Header: React.FC = () => {
         {/* Desktop Nav Links */}
         <nav className="hidden lg:flex items-center gap-8 font-display font-bold text-base tracking-wider uppercase">
           <a href="#divisions" className="text-gray-300 hover:text-instinctGold transition">Divisions</a>
-          <a href="#divisions" className="text-gray-300 hover:text-instinctGold transition">Roster</a>
+          {/* <a href="#divisions" className="text-gray-300 hover:text-instinctGold transition">Roster</a> */}
           <a href="#matches" className="text-gray-300 hover:text-instinctGold transition">Matches</a>
-          <a href="#merch" className="text-gray-300 hover:text-instinctGold transition">Pro Kit</a>
           <a href="#news" className="text-gray-300 hover:text-instinctGold transition">News</a>
+          <a href="#merch" className="text-gray-300 hover:text-instinctGold transition">Sponsor</a>
           <a href="#tryouts" className="text-gray-300 hover:text-instinctGold transition">Tryouts</a>
         </nav>
 
         {/* Action Buttons */}
         <div className="flex items-center gap-3">
-          <button
+          {/* TODO : CART Feature to be implemented with respect to PrintShonen */}
+          {/* <button
             onClick={() => setIsCartOpen(true)}
             aria-label="Shopping Cart"
             className="relative p-2.5 rounded-lg bg-surfaceLight hover:bg-white/10 border border-white/10 text-gray-200 hover:text-instinctGold transition"
@@ -84,7 +85,7 @@ export const Header: React.FC = () => {
             <span className="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-phoenixFlame text-white font-mono text-[11px] font-bold flex items-center justify-center">
               {totalCartItems}
             </span>
-          </button>
+          </button> */}
 
           <button
             onClick={() => scrollToSection('tryouts')}

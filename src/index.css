@@ -3,6 +3,11 @@
 @tailwind utilities;
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 7.5rem; /* 120px — clears the ~113px sticky ticker + navbar */
+  }
+  
   body {
     background-color: #070709;
     color: #f3f4f6;

@@ -40,7 +40,7 @@ interface AppContextValue {
 const AppContext = createContext<AppContextValue | undefined>(undefined);
 
 export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [activeDivision, setActiveDivision] = useState<DivisionKey>('VALORANT');
+  const [activeDivision, setActiveDivision] = useState<DivisionKey>('BGMI');
   const [cart, setCart] = useState<CartItem[]>([]);
   const [isCartOpen, setIsCartOpen] = useState(false);
 

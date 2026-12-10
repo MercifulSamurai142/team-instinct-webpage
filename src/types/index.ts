@@ -15,17 +15,14 @@ export interface PlayerGear {
 export interface Player {
   id: string;
   game: DivisionKey;
-  ign: string;
+  ign: string; // Discord ID
   name: string;
   role: string;
-  flag: string;
-  country: string;
-  kd: string;
-  hs: string;
-  acs: string;
-  avatarUrl?: string; // Ready for Supabase Storage URLs
-  gear: PlayerGear;
-  bio: string;
+  age: number | string;
+  social: string;
+  flag?: string;
+  country?: string;
+  avatarUrl?: string;
 }
 
 export interface UpcomingMatch {
@@ -50,16 +47,28 @@ export interface MatchResult {
   date: string;
 }
 
+export interface Achievement {
+  id: string;
+  year: string;
+  date: string;
+  title: string;
+  tournament: string;
+  game: DivisionKey;
+  placement: '1ST' | '2ND' | '3RD' | 'RESULT';
+  prize: string;
+  tier: string;
+  highlightNote: string;
+}
+
 export interface MerchItem {
   id: string;
   name: string;
-  tag: string;
+  category: string;
   price: number;
-  desc: string;
-  iconName: 'shirt' | 'vest' | 'mousepad';
-  accent: string;
-  sizes: string[];
-  imageUrl?: string; // Ready for Supabase Storage URLs
+  sizes?: string[];
+  tag: string;
+  imageUrl?: string;
+  url: string;
 }
 
 export interface CartItem {
@@ -82,4 +91,40 @@ export interface NewsArticle {
 export interface ToastMessage {
   id: string;
   message: string;
+}
+
+export interface OrgPillar {
+  id: string;
+  code: string;
+  title: string;
+  description: string;
+  iconName: 'flame' | 'target' | 'shield' | 'globe';
+}
+
+export interface OrgMilestone {
+  year: string;
+  title: string;
+  detail: string;
+}
+
+export interface AboutData {
+  tag: string;
+  headline: string;
+  highlightedHeadline: string;
+  storyLead: string;
+  storyBody: string;
+  foundedYear: string;
+  headquarters: string;
+  mission: {
+    title: string;
+    statement: string;
+    points: string[];
+  };
+  vision: {
+    title: string;
+    statement: string;
+    points: string[];
+  };
+  pillars: OrgPillar[];
+  timeline: OrgMilestone[];
 }

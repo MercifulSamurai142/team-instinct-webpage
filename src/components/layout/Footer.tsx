@@ -95,7 +95,7 @@ export const Footer: React.FC = () => {
               <span>partnerships@teaminstinct.gg</span>
             </a>
             <div className="mt-4 p-3 rounded-lg bg-surface border border-white/5 font-mono text-xs text-gray-400">
-              HQ: Los Angeles • Seoul • Mumbai
+              HQ: Kolkata, India
             </div>
           </div>
         </div>

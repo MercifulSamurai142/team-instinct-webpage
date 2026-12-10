@@ -13,6 +13,9 @@ import { StreamModal } from './components/modals/StreamModal';
 import { NewsModal } from './components/modals/NewsModal';
 import { CartDrawer } from './components/modals/CartDrawer';
 import { ToastContainer } from './components/ui/ToastContainer';
+import { AchievementsSection } from './components/sections/AchievementsSection';
+import { AboutSection } from './components/sections/AboutSection';
+import { ContentCreatorSection } from './components/sections/ContentCreatorSection';
 
 export function App() {
   return (
@@ -22,15 +25,19 @@ export function App() {
 
         <main className="flex-grow">
           <HeroSection />
+          <AboutSection />
           <PartnersStrip />
           <RosterSection />
+          <ContentCreatorSection />
           <MatchesSection />
+          <AchievementsSection />
+          <NewsSection />
           <MerchSection />
+          <TryoutsSection />
 
           <section id="news" className="py-24 bg-surface/50 border-t border-white/10">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-              <NewsSection />
-              <TryoutsSection />
+              
             </div>
           </section>
         </main>
